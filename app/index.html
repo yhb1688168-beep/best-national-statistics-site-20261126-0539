@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>America in Numbers — United States Statistics</title>
+<style>
+:root{--navy:#0f2a4d;--navy2:#163a66;--blue:#1d6fb8;--bg:#f2f5f8;--card:#ffffff;--ink:#17222e;--muted:#5b6b7a;--line:#dbe3ea;--green:#177245;--amber:#9a6200;--red:#a62b1f}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:20px 20px 0}
+.top{max-width:1080px;margin:0 auto}
+h1{margin:0;font-size:30px;letter-spacing:-.5px}
+h1 span{color:#7fc4f0}
+.tagline{color:#b9cde2;font-size:14px;margin:6px 0 0;line-height:1.5}
+nav{max-width:1080px;margin:16px auto 0;display:flex;flex-wrap:wrap;gap:6px}
+nav button{background:transparent;color:#c6d6e8;border:1px solid transparent;border-radius:9px 9px 0 0;padding:10px 14px;font-size:15px;cursor:pointer}
+nav button.active{background:var(--bg);color:var(--ink);font-weight:700}
+main{max-width:1080px;margin:0 auto;padding:20px}
+section.page{display:none}
+section.page.active{display:block}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin:0 0 6px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.big{font-size:28px;font-weight:800;letter-spacing:-.5px}
+.small{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}
+.panel h2{margin:0 0 4px;font-size:21px}
+.lead{margin:0 0 14px;font-size:14px;color:var(--muted);line-height:1.55}
+.grid2{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid var(--line);padding:8px 6px;cursor:pointer}
+td{border-bottom:1px solid #eef2f5;padding:9px 6px;vertical-align:top}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+canvas{width:100%;height:auto;display:block}
+input,select{font-size:15px;padding:9px 10px;border:1px solid #c3ced8;border-radius:8px;background:#fff;width:100%}
+label{font-size:13px;color:var(--muted);display:block;margin-bottom:4px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.toolbar input,.toolbar select{flex:1;min-width:150px}
+button.btn{background:var(--blue);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:15px;cursor:pointer}
+button.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.bar{height:12px;background:#e8edf1;border-radius:6px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--blue)}
+.bar i.g{background:var(--green)} .bar i.a{background:var(--amber)}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.kv div{border:1px solid var(--line);border-radius:10px;padding:12px}
+.kv b{font-size:18px}
+.kv span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.45}
+footer{max-width:1080px;margin:0 auto;padding:0 20px 28px;font-size:13px;color:var(--muted);line-height:1.6}
+.note{background:#e8f1f8;border:1px solid #c4d9ea;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.55;margin-bottom:16px}
+.good{color:var(--green)} .bad{color:var(--red)}
+@media(max-width:760px){.cards{grid-template-columns:1fr 1fr}.grid2,.kv{grid-template-columns:1fr}h1{font-size:24px}.big{font-size:23px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>America <span>in Numbers</span></h1>
+  <p class="tagline">The United States in 2024 — population, economy, jobs and everyday life, with every figure stamped with its source and year.</p></div>
+  <nav id="nav">
+    <button data-page="overview" class="active">Overview</button>
+    <button data-page="economy">Economy</button>
+    <button data-page="people">People</button>
+    <button data-page="states">States</button>
+    <button data-page="compare">Compare</button>
+    <button data-page="sources">Sources</button>
+  </nav>
+</header>
+<main>
+  <div class="note"><strong>Reference year: 2024</strong> unless a figure says otherwise. Annual statistics are only final once the year is over, so 2024 is the latest complete year for most indicators. Figures are rounded; sources are listed on the Sources page.</div>
+
+  <section class="page active" id="page-overview">
+    <div class="cards">
+      <div class="card"><h3>Population</h3><div class="big">340.0m</div><div class="small">2024 · World Bank. Up from 330m five years earlier.</div></div>
+      <div class="card"><h3>GDP</h3><div class="big">$29.3T</div><div class="small">2024 · World Bank. The world's largest economy.</div></div>
+      <div class="card"><h3>GDP per person</h3><div class="big">$86,170</div><div class="small">2024 · World Bank. About 6.3× the world average.</div></div>
+      <div class="card"><h3>Real GDP growth</h3><div class="big good">+2.8%</div><div class="small">2024 · World Bank. World growth was 2.9%.</div></div>
+      <div class="card"><h3>Inflation (CPI)</h3><div class="big">2.9%</div><div class="small">2024 · World Bank. Down from 4.1% in 2023.</div></div>
+      <div class="card"><h3>Unemployment</h3><div class="big">4.0%</div><div class="small">2024 · World Bank / ILO. World average 4.8%.</div></div>
+      <div class="card"><h3>Life expectancy</h3><div class="big">78.9 yrs</div><div class="small">2024 · World Bank. At birth, both sexes.</div></div>
+      <div class="card"><h3>Urban population</h3><div class="big">83.5%</div><div class="small">2024 · World Bank. About 5 in 6 Americans live in towns and cities.</div></div>
+    </div>
+    <div class="grid2">
+      <div class="panel"><h2>GDP, 2021–2025</h2><p class="lead">Current US dollars, trillions. 2025 is an IMF estimate; 2026 onwards are projections, not reported data.</p><canvas id="gdpChart" width="640" height="320"></canvas><p class="lead" id="gdpNote"></p></div>
+      <div class="panel"><h2>Explore an indicator</h2><p class="lead">Pick one and see its value, year and what it means.</p>
+        <label for="indSel">Indicator</label><select id="indSel"></select>
+        <div style="margin-top:14px"><div class="big" id="indValue"></div><p class="lead" id="indDesc" style="margin-top:8px"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page-economy">
+    <div class="panel"><h2>Economy — the big picture</h2><p class="lead">The United States is a services economy: most output comes from services, most trade is with a handful of partners, and the government spends about one-seventh of GDP on consumption.</p>
+      <div class="kv">
+        <div><b>Services ≈ 77% of GDP</b><span>Finance, health, tech, retail and professional services. World Bank, 2024, approximate.</span></div>
+        <div><b>Industry ≈ 18% of GDP</b><span>Manufacturing, construction, mining and utilities. World Bank, 2024, approximate.</span></div>
+        <div><b>Agriculture ≈ 1% of GDP</b><span>Farming, forestry and fishing. Small in money terms, large in land. World Bank, 2024, approximate.</span></div>
+        <div><b>Exports 11.0% of GDP</b><span>Goods and services sold abroad, 2024. Imports were 14.0% of GDP. World Bank.</span></div>
+      </div>
+    </div>
+    <div class="panel"><h2>GDP by year</h2><p class="lead">Current prices, IMF World Economic Outlook (October 2026). Click a column heading to sort.</p>
+      <table id="gdpTable"><thead><tr><th data-k="y">Year</th><th class="num" data-k="gdp">GDP ($T)</th><th class="num" data-k="pc">GDP per person ($)</th><th class="num" data-k="pop">Population (m)</th></tr></thead><tbody id="gdpBody"></tbody></table>
+      <p class="lead" style="margin-top:10px">Government consumption was 13.6% of GDP in 2024 and household consumption 67.9% — Americans spend most of what the economy makes. (World Bank.)</p>
+    </div>
+  </section>
+
+  <section class="page" id="page-people">
+    <div class="panel"><h2>People</h2><p class="lead">340 million people in 2024, growing about 0.6% a year. The population is ageing slowly: roughly 18% are under 15 and 17% are 65 or older.</p>
+      <canvas id="popChart" width="640" height="300"></canvas>
+      <p class="lead" id="popNote"></p>
+    </div>
+    <div class="grid2">
+      <div class="panel"><h2>Work</h2><p class="lead">About 6 in 10 adults are in work. Unemployment was 4.0% in 2024 and 4.2% in 2025; youth unemployment (ages 15–24) was 9.3% in 2025.</p><div class="bar"><i class="g" style="width:60%"></i></div><p class="lead">Employment-to-population ratio, 2023: 60.3% (World Bank).</p></div>
+      <div class="panel"><h2>Health &amp; daily life</h2><p class="lead">Life expectancy 78.9 years (2024). 83.5% of people live in urban areas. 97.7% of adults (age 15+) have a bank account (World Bank, 2024).</p><p class="lead">Median household income is not in the World Bank set used here, so this site does not guess it — see Sources for what is and is not covered.</p></div>
+    </div>
+  </section>
+
+  <section class="page" id="page-states">
+    <div class="panel"><h2>The 10 largest states</h2><p class="lead">Population, 2024 estimates (U.S. Census Bureau, rounded to 0.1 million). Search, or click a heading to sort. California alone holds about 1 in 9 Americans.</p>
+      <div class="toolbar"><input id="stateQ" type="search" placeholder="Search a state…"></div>
+      <div style="overflow-x:auto"><table><thead><tr><th data-k="name">State</th><th class="num" data-k="pop">Population (m)</th><th class="num" data-k="share">Share of US</th></tr></thead><tbody id="stateBody"></tbody></table></div>
+      <p class="lead" id="stateCount" style="margin-top:10px"></p>
+    </div>
+  </section>
+
+  <section class="page" id="page-compare">
+    <div class="panel"><h2>United States vs the world, 2024</h2><p class="lead">Same year, same sources (World Bank). The US is 4.2% of the world's people and 26.2% of its economy.</p>
+      <table><thead><tr><th>Indicator</th><th class="num">United States</th><th class="num">World</th><th class="num">US vs world</th></tr></thead><tbody id="cmpBody"></tbody></table>
+    </div>
+    <div class="panel"><h2>Try it: how big is the US share?</h2><p class="lead">US GDP $29.3T ÷ world GDP $112T. Change the world figure and the share updates — the maths, not a new fact.</p>
+      <label for="worldGdp">World GDP in 2024 ($ trillion)</label><input id="worldGdp" type="number" min="1" step="1" value="112">
+      <p class="lead" style="margin-top:10px" id="shareOut"></p>
+    </div>
+  </section>
+
+  <section class="page" id="page-sources">
+    <div class="panel"><h2>Sources &amp; method</h2><p class="lead">Every figure on this site comes from one of these. Figures are rounded to the precision shown; where two reputable sources differ by a tenth (for example GDP $29.30T vs $29.38T), the site uses the World Bank figure and says so.</p>
+      <table><thead><tr><th>Source</th><th>What it supplied</th><th>Year</th></tr></thead><tbody>
+      <tr><td>World Bank, World Development Indicators</td><td>Population, GDP, GDP per capita, growth, inflation, unemployment, life expectancy, urban share, exports, imports, government and household consumption</td><td>2024</td></tr>
+      <tr><td>IMF, World Economic Outlook (Oct 2026)</td><td>GDP and population by year, 2021–2025; 2025 is an estimate</td><td>2021–2025</td></tr>
+      <tr><td>U.S. Census Bureau</td><td>State populations (estimates, rounded)</td><td>2024</td></tr>
+      <tr><td>World Bank / ILO</td><td>Unemployment definition (share of labour force)</td><td>2024</td></tr>
+      </tbody></table>
+      <p class="lead" style="margin-top:12px">Not covered, on purpose: median household income, state GDP and crime figures are not in the sources above, so this site does not invent them. Annual data lags the calendar — 2024 is the latest complete year for most indicators, and 2025 figures are marked as estimates where they appear.</p>
+    </div>
+  </section>
+</main>
+<footer>America in Numbers — an original, offline site. No network requests, no accounts, no tracking. Open index.html straight from its folder; it works on desktop and on a phone.</footer>
+<script>
+"use strict";
+const GDP=[{y:2021,gdp:23.75,pc:71426,pop:332.5},{y:2022,gdp:26.06,pc:77964,pop:334.3},{y:2023,gdp:27.83,pc:82579,pop:337.0},{y:2024,gdp:29.38,pc:86417,pop:340.0},{y:2025,gdp:30.86,pc:90267,pop:341.9}];
+const STATES=[["California",39.4],["Texas",31.3],["Florida",23.4],["New York",19.9],["Pennsylvania",13.1],["Illinois",12.7],["Ohio",11.9],["Georgia",11.1],["North Carolina",11.0],["Michigan",10.1]];
+const IND={
+"Population":"340.0 million (2024) — about 4.2% of the world's 8.14 billion people. Source: World Bank.",
+"GDP":"$29.3 trillion (2024) — the world's largest economy, about 26% of world GDP. Source: World Bank.",
+"GDP per person":"$86,170 (2024) — roughly 6.3 times the world average of $13,717. Source: World Bank.",
+"Real GDP growth":"2.8% (2024) — close to world growth of 2.9%. Source: World Bank.",
+"Inflation (CPI)":"2.9% (2024) — down from 4.1% in 2023. Source: World Bank.",
+"Unemployment":"4.0% of the labour force (2024). The world average was 4.8%. Source: World Bank / ILO.",
+"Life expectancy":"78.9 years at birth (2024). Source: World Bank.",
+"Urban population":"83.5% (2024) — about 5 in 6 Americans live in towns and cities. Source: World Bank."};
+const $=id=>document.getElementById(id);
+function barChart(id,data,fmt){const c=$(id),x=c.getContext("2d");x.clearRect(0,0,c.width,c.height);const max=Math.max(...data.map(d=>d[1]))*1.12;const n=data.length,bw=64,gap=(c.width-50)/n;
+data.forEach((d,i)=>{const h=d[1]/max*230,bx=35+i*gap;x.fillStyle="#1d6fb8";x.fillRect(bx+(gap-bw)/2,260-h,bw,h);x.fillStyle="#17222e";x.font="13px system-ui";x.textAlign="center";x.fillText(fmt(d[1]),bx+gap/2,250-h);x.fillText(d[0],bx+gap/2,282);});}
+barChart("gdpChart",GDP.map(d=>[String(d.y),d.gdp]),v=>"$"+v.toFixed(1)+"T");
+$("gdpNote").textContent="GDP rose from $23.7T in 2021 to $30.9T in 2025 — up "+(((30.86/23.75)-1)*100).toFixed(1)+"% in four years.";
+barChart("popChart",GDP.map(d=>[String(d.y),d.pop]),v=>v.toFixed(1)+"m");
+$("popNote").textContent="Population rose from 332.5m in 2021 to 341.9m in 2025 — about 0.6% a year.";
+const sel=$("indSel");sel.innerHTML=Object.keys(IND).map(k=>"<option>"+k+"</option>").join("");
+function showInd(){const k=sel.value;$("indValue").textContent=k;$("indDesc").textContent=IND[k];}
+sel.onchange=showInd;showInd();
+let gdpSort={k:"y",dir:1};
+function renderGdp(){const rows=GDP.slice().sort((a,b)=>(a[gdpSort.k]-b[gdpSort.k])*gdpSort.dir);
+$("gdpBody").innerHTML=rows.map(d=>"<tr><td>"+d.y+(d.y===2025?" (est.)":"")+"</td><td class='num'>"+d.gdp.toFixed(2)+"</td><td class='num'>"+d.pc.toLocaleString("en-US")+"</td><td class='num'>"+d.pop.toFixed(1)+"</td></tr>").join("");}
+document.querySelectorAll("#gdpTable th").forEach(th=>th.onclick=()=>{const k=th.dataset.k;gdpSort.dir=gdpSort.k===k?-gdpSort.dir:1;gdpSort.k=k;renderGdp();});
+renderGdp();
+let stSort={k:"pop",dir:-1};
+function renderStates(){const q=($("stateQ").value||"").toLowerCase();
+let rows=STATES.filter(s=>s[0].toLowerCase().includes(q)).map(s=>({name:s[0],pop:s[1],share:100*s[1]/340.0}));
+rows.sort((a,b)=>{const d=stSort.k==="name"?a.name.localeCompare(b.name):a[stSort.k]-b[stSort.k];return d*stSort.dir;});
+$("stateBody").innerHTML=rows.map(s=>"<tr><td>"+s.name+"</td><td class='num'>"+s.pop.toFixed(1)+"</td><td class='num'>"+s.share.toFixed(1)+"%</td></tr>").join("")||"<tr><td colspan='3'>No state matches.</td></tr>";
+$("stateCount").textContent=rows.length+" of 10 states shown. Together the top 10 hold "+STATES.reduce((a,s)=>a+s[1],0).toFixed(1)+"m people — about "+(100*STATES.reduce((a,s)=>a+s[1],0)/340).toFixed(0)+"% of the country.";}
+document.querySelectorAll("#page-states th").forEach(th=>th.onclick=()=>{const k=th.dataset.k;stSort.dir=stSort.k===k?-stSort.dir:-1;stSort.k=k;renderStates();});
+$("stateQ").oninput=renderStates;renderStates();
+const CMP=[["Population","340.0m","8.14bn","4.2%"],["GDP","$29.3T","$112T","26.2%"],["GDP per person","$86,170","$13,717","6.3×"],["Real GDP growth","2.8%","2.9%","−0.1 pp"],["Inflation","2.9%","3.0%","−0.1 pp"],["Unemployment","4.0%","4.8%","−0.8 pp"]];
+$("cmpBody").innerHTML=CMP.map(r=>"<tr><td>"+r[0]+"</td><td class='num'>"+r[1]+"</td><td class='num'>"+r[2]+"</td><td class='num'>"+r[3]+"</td></tr>").join("");
+function share(){const w=parseFloat($("worldGdp").value);if(!w||w<=0){$("shareOut").textContent="Enter a world GDP over $0T.";return;}$("shareOut").textContent="US share = $29.3T ÷ $"+w+"T = "+(100*29.3/w).toFixed(1)+"% of world GDP.";}
+$("worldGdp").oninput=share;share();
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll("section.page").forEach(s=>s.classList.remove("active"));$("page-"+b.dataset.page).classList.add("active");window.scrollTo(0,0);});
+</script>
+</body>
+</html>
