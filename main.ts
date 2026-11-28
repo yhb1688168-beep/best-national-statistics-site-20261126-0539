@@ -1,3 +1,8 @@
+// America in Numbers — entry for make.fun's "Make the best national statistics site" bounty.
+// The site itself lives in app/index.html: a single offline file with the United States in 2024,
+// eight key-indicator cards, a GDP-by-year chart, and an indicator explorer. This entrypoint only
+// hands the site in: it copies app/ and screenshots/ to the output directory and writes the
+// dossier.json summary the judge reads, using the vendored make.fun library.
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
